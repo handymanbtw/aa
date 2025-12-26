@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Handyman BTW | Kailua-Kona, HI</title>
+  <meta name="description" content="Handyman services in Kailua-Kona, Hawaii. Reliable, fast, and fair pricing." />
+  <style>
+    :root { --max: 980px; --pad: 18px; }
+    body { margin:0; font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif; color:#111; line-height:1.5; }
+    a { color: inherit; }
+    header { background:#0f172a; color:#fff; }
+    .wrap { max-width: var(--max); margin: 0 auto; padding: 0 var(--pad); }
+    .topbar { display:flex; align-items:center; justify-content:space-between; gap: 14px; padding: 16px 0; }
+    .brand { font-weight: 800; letter-spacing: .2px; }
+    .cta a { display:inline-block; padding:10px 14px; border-radius: 10px; background:#22c55e; color:#052e16; text-decoration:none; font-weight:700; }
+    .hero { padding: 42px 0; }
+    .hero h1 { margin: 0 0 10px; font-size: clamp(28px, 4vw, 44px); line-height:1.1; }
+    .hero p { margin: 0 0 18px; max-width: 60ch; opacity:.92; }
+    .grid { display:grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 18px 0 0; }
+    .card { background:#111827; border: 1px solid rgba(255,255,255,.1); border-radius: 14px; padding: 14px; }
+    main { padding: 28px 0; }
+    h2 { font-size: 22px; margin: 28px 0 10px; }
+    .services { display:grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    .svc { border:1px solid #e5e7eb; border-radius: 14px; padding: 14px; background:#fff; }
+    .svc b { display:block; margin-bottom: 6px; }
+    .two { display:grid; grid-template-columns: 1.2fr .8fr; gap: 16px; align-items:start; }
+    .box { border:1px solid #e5e7eb; border-radius: 14px; padding: 14px; background:#fff; }
+    .muted { color:#4b5563; }
+    footer { border-top:1px solid #e5e7eb; padding: 18px 0; color:#4b5563; font-size: 14px; }
+    .pill { display:inline-block; padding: 6px 10px; border-radius: 999px; background:#f3f4f6; border:1px solid #e5e7eb; margin: 6px 6px 0 0; }
+    @media (max-width: 860px) { .grid, .services, .two { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="topbar">
+        <div class="brand">Handyman BTW</div>
+        <div class="cta">
+          <a href="tel:+18085551234">Call / Text</a>
+        </div>
+      </div>
+
+      <section class="hero">
+        <h1>Reliable handyman help in Kailua-Kona.</h1>
+        <p>Small repairs, installs, and punch-lists done right. Fast scheduling, clear communication, and fair pricing.</p>
+
+        <div class="grid">
+          <div class="card"><b>Rate</b><div>$70/hr</div><div class="muted">plus materials</div></div>
+          <div class="card"><b>Service Area</b><div>Kailua-Kona</div><div class="muted">Big Island, HI</div></div>
+          <div class="card"><b>Get a Quote</b><div>Text photos</div><div class="muted">same-day estimate</div></div>
+        </div>
+      </section>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <h2>Services</h2>
+      <div class="services">
+        <div class="svc"><b>Drywall & patching</b><div class="muted">holes, dents, texture touch-ups</div></div>
+        <div class="svc"><b>Doors & hardware</b><div class="muted">handles, hinges, alignment</div></div>
+        <div class="svc"><b>TV / shelf mounting</b><div class="muted">secure installs, clean finish</div></div>
+        <div class="svc"><b>Faucets & fixtures</b><div class="muted">swap-outs, minor leaks</div></div>
+        <div class="svc"><b>Furniture assembly</b><div class="muted">IKEA and more</div></div>
+        <div class="svc"><b>Punch-list / rentals</b><div class="muted">turnovers, quick fixes</div></div>
+      </div>
+
+      <h2>Why people hire me</h2>
+      <div class="two">
+        <div class="box">
+          <div class="pill">Shows up on time</div>
+          <div class="pill">Clean work</div>
+          <div class="pill">Clear pricing</div>
+          <div class="pill">Good communication</div>
+          <div class="pill">Respectful in your home</div>
+          <p class="muted" style="margin-top:12px;">
+            I’m a one-man operation, so you get direct communication and consistent quality.
+          </p>
+        </div>
+
+        <div class="box">
+          <h3 style="margin:0 0 8px;">Request a quote</h3>
+          <p class="muted" style="margin:0 0 10px;">Text your name, address area, and photos of the job.</p>
+          <p style="margin:0 0 6px;"><b>Phone:</b> <a href="tel:+18085551234">(808) 555-1234</a></p>
+          <p style="margin:0 0 6px;"><b>Email:</b> <a href="mailto:hello@handymanbtw.com">hello@handymanbtw.com</a></p>
+          <p class="muted" style="margin:10px 0 0;">Hours: Mon–Sat • 8am–6pm</p>
+        </div>
+      </div>
+
+      <h2>Recent work</h2>
+      <div class="box">
+        <p class="muted" style="margin:0;">
+          Add photos here later (I can format a gallery once you send images).
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      © <span id="y"></span> Handyman BTW • Kailua-Kona, Hawaiʻi
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
